@@ -1,15 +1,24 @@
-[![banner](banner.svg)](https://www.linkedin.com/in/sj-park-kr)
+﻿[![박성제 — 한 계단씩 올라온 개발자. 개인 사이트 열기](banner.svg)](https://sj-park-kr.github.io/)
 
-### 👋 안녕하세요, 박성제입니다
+### 안녕하세요, 박성제입니다
 
-- 💼 **삼성전자** 개발자 (2022 ~ 현재)
-- 🥇 **2015 국제기능올림픽(WorldSkills)** 메카트로닉스 금메달
+기능사에서 기능장까지, 선수에서 부심사장까지, 하드웨어 제어에서 백엔드까지.
+한 계단씩 배우고 만들며 일의 범위를 넓혀 왔습니다.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sj-park-kr)
+- **삼성전자 백엔드 개발자** · 2022–현재
+- **2015 국제기능올림픽 메카트로닉스 금메달** · 선수 지도와 기능경기대회 심사 활동
+- 지금은 **AI 에이전트, 설비 엣지 시스템, 대용량 데이터 파이프라인**을 만듭니다.
 
-### 🛠 Projects
+[개인 사이트](https://sj-park-kr.github.io/) · [개발 블로그](https://sj-park-kr.github.io/dev-log/) · [LinkedIn](https://www.linkedin.com/in/sj-park-kr) · [이메일](mailto:tjdwp77c@gmail.com)
 
-- [SleepingGiant](https://github.com/sj-park-kr/SleepingGiant) — 급등주 찾기 프로그램
-- [hackathon-harness](https://github.com/sj-park-kr/hackathon-harness) — AI 해커톤용 Claude Code 하네스
-- [sk-hynix-hackathon](https://github.com/sj-park-kr/sk-hynix-hackathon) — SK하이닉스 해커톤 대비 연습실
-- [matdangkke](https://github.com/sj-park-kr/matdangkke) — 연인 등 서로의 다툼을 중재해 주는 AI 상담사
+### 만들고 기록하는 것
+
+| 프로젝트 | 소개 |
+| --- | --- |
+| [Footlapse](https://github.com/sj-park-kr/footlapse-intro) | 하루의 이동 경로를 4초 타임랩스로 보여 주는 Android 앱 |
+| [맞땅께](https://github.com/sj-park-kr/matdangkke-intro) | 카톡 대화에서 서로의 마음을 풀어 주는 AI 중재인 · 출시 준비 중 |
+| [dev-log](https://sj-park-kr.github.io/dev-log/) | 어려운 개발 개념을 하나의 비유로 풀어내는 블로그 |
+| [fullstack-harness](https://github.com/sj-park-kr/fullstack-harness) | AI 해커톤을 위한 Claude Code 하네스 |
+| [SleepingGiant](https://github.com/sj-park-kr/SleepingGiant) | 급등주 찾기 프로그램 |
+
+경력과 기능경기 활동에 대한 자세한 이야기는 [개인 사이트](https://sj-park-kr.github.io/)에 정리했습니다. [English →](https://sj-park-kr.github.io/en/)
