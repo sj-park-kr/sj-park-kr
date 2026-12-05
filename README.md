@@ -6,16 +6,41 @@ class SJPark(BackendDeveloper):
     한 계단씩 배우고 만들며 일의 범위를 넓혀 왔습니다."""
 
     name = "박성제"
+    born = (1995, "Masan, Korea")
+    education = ["창원기계공업고등학교", "한양대학교 정보융합전공"]
     role = "Backend Developer @ Samsung Electronics (2022–)"
     award = "2015 WorldSkills Mechatronics 🥇"
     side_quest = ["선수 지도", "기능경기대회 심사"]
-    building = ["AI agents", "Equipment edge systems", "Large-scale data pipelines"]
+
+    building = [
+        "AI agents",
+        "Equipment edge systems",
+        "Large-scale data pipelines",
+        "Data analysis & ML",
+        "Monitoring services",
+    ]
+
+    stack = {
+        "language":  ["Python", "TypeScript", "C#", "C++"],
+        "backend":   ["FastAPI", "Temporal"],
+        "data":      ["Kafka", "Spark", "Airflow", "Trino"],
+        "lakehouse": ["Iceberg", "Nessie", "MinIO"],
+        "database":  ["SQL Server", "PostgreSQL", "Cassandra", "Redis", "MongoDB", "SQLite"],
+        "infra":     ["Docker", "Kubernetes", "Helm", "Jenkins", "Linux"],
+        "app":       ["React Native"],
+        "ai_tools":  ["Claude Code", "Codex", "Gemini"],
+    }
+
+    mbti = "ISTJ"
+    work_style = "혼자 깊게 파고들고, 불편한 일을 찾아 개선합니다"
+    ai = "AI 네이티브 — 기획부터 개발까지 AI 에이전트와 함께"
+    day_off = ["앱 만들기", "책 읽기"]
 
     def motto(self):
         return "한 계단씩."
 ```
 
-<img src="https://skillicons.dev/icons?i=py,kafka,fastapi,redis,postgres,docker,kubernetes,ts,react,linux" alt="Python, Kafka, FastAPI, Redis, PostgreSQL, Docker, Kubernetes, TypeScript, React, Linux">
+<img src="https://skillicons.dev/icons?i=py,ts,cs,cpp,fastapi,kafka,postgres,cassandra,redis,mongodb,sqlite,docker,kubernetes,jenkins,linux,react" alt="Python, TypeScript, C#, C++, FastAPI, Kafka, PostgreSQL, Cassandra, Redis, MongoDB, SQLite, Docker, Kubernetes, Jenkins, Linux, React Native">
 
 [개인 사이트](https://sj-park-kr.github.io/) · [개발 블로그](https://sj-park-kr.github.io/dev-log/) · [LinkedIn](https://www.linkedin.com/in/sj-park-kr) · [이메일](mailto:tjdwp77c@gmail.com)
 
