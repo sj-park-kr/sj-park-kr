@@ -1,4 +1,4 @@
-﻿[![박성제 — 한 계단씩 올라온 개발자. 개인 사이트 열기](banner.svg)](https://sj-park-kr.github.io/)
+<a href="https://sj-park-kr.github.io/"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&pause=1200&center=true&vCenter=true&width=600&lines=%ED%95%9C+%EA%B3%84%EB%8B%A8%EC%94%A9.;Backend+Developer+%40+Samsung;AI+agents+%C2%B7+Edge+%C2%B7+Data+pipelines" alt="한 계단씩. Backend Developer @ Samsung. AI agents · Edge · Data pipelines"></a>
 
 ```python
 class SJPark(BackendDeveloper):
@@ -14,6 +14,8 @@ class SJPark(BackendDeveloper):
     def motto(self):
         return "한 계단씩."
 ```
+
+<img src="https://skillicons.dev/icons?i=py,kafka,fastapi,redis,postgres,docker,kubernetes,ts,react,linux" alt="Python, Kafka, FastAPI, Redis, PostgreSQL, Docker, Kubernetes, TypeScript, React, Linux">
 
 [개인 사이트](https://sj-park-kr.github.io/) · [개발 블로그](https://sj-park-kr.github.io/dev-log/) · [LinkedIn](https://www.linkedin.com/in/sj-park-kr) · [이메일](mailto:tjdwp77c@gmail.com)
 
