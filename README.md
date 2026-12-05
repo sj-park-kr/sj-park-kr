@@ -1,3 +1,5 @@
+<a href="https://sj-park-kr.github.io/"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&pause=1200&center=true&vCenter=true&width=600&lines=%ED%95%9C+%EA%B3%84%EB%8B%A8%EC%94%A9.;Backend+Developer+%40+Samsung;AI+agents+%C2%B7+Edge+%C2%B7+Data+pipelines" alt="한 계단씩. Backend Developer @ Samsung. AI agents · Edge · Data pipelines"></a>
+
 ```python
 class SJPark(BackendDeveloper):
     """기능사에서 기능장까지, 선수에서 부심사장까지, 하드웨어 제어에서 백엔드까지.
