@@ -42,7 +42,7 @@ class SJPark(BackendDeveloper):
 
 <img src="https://skillicons.dev/icons?i=py,ts,cs,cpp,fastapi,kafka,postgres,cassandra,redis,mongodb,sqlite,docker,kubernetes,jenkins,linux,react" alt="Python, TypeScript, C#, C++, FastAPI, Kafka, PostgreSQL, Cassandra, Redis, MongoDB, SQLite, Docker, Kubernetes, Jenkins, Linux, React Native">
 
-[개인 사이트](https://sj-park-kr.github.io/) · [개발 블로그](https://sj-park-kr.github.io/dev-log/) · [LinkedIn](https://www.linkedin.com/in/sj-park-kr) · [이메일](mailto:tjdwp77c@gmail.com)
+[개발 블로그](https://sj-park-kr.github.io/) · [LinkedIn](https://www.linkedin.com/in/sj-park-kr) · [이메일](mailto:tjdwp77c@gmail.com)
 
 ### 만들고 기록하는 것
 
@@ -50,6 +50,6 @@ class SJPark(BackendDeveloper):
 | --- | --- |
 | [Footlapse](https://github.com/sj-park-kr/footlapse-intro) | 하루의 이동 경로를 4초 타임랩스로 보여 주는 Android 앱 |
 | [맞땅께](https://github.com/sj-park-kr/matdangkke-intro) | 카톡 대화에서 서로의 마음을 풀어 주는 AI 중재인 · 출시 준비 중 |
-| [dev-log](https://sj-park-kr.github.io/dev-log/) | 어려운 개발 개념을 하나의 비유로 풀어내는 블로그 |
+| [dev-log](https://sj-park-kr.github.io/) | 어려운 개발 개념을 하나의 비유로 풀어내는 블로그 |
 | [fullstack-harness](https://github.com/sj-park-kr/fullstack-harness) | AI 해커톤을 위한 Claude Code 하네스 |
 | [SleepingGiant](https://github.com/sj-park-kr/SleepingGiant) | 급등주 찾기 프로그램 |
