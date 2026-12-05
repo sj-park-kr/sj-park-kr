@@ -1,13 +1,19 @@
 ﻿[![박성제 — 한 계단씩 올라온 개발자. 개인 사이트 열기](banner.svg)](https://sj-park-kr.github.io/)
 
-### 안녕하세요, 박성제입니다
+```python
+class SJPark(BackendDeveloper):
+    """기능사에서 기능장까지, 선수에서 부심사장까지, 하드웨어 제어에서 백엔드까지.
+    한 계단씩 배우고 만들며 일의 범위를 넓혀 왔습니다."""
 
-기능사에서 기능장까지, 선수에서 부심사장까지, 하드웨어 제어에서 백엔드까지.
-한 계단씩 배우고 만들며 일의 범위를 넓혀 왔습니다.
+    name = "박성제"
+    role = "Backend Developer @ Samsung Electronics (2022–)"
+    award = "2015 WorldSkills Mechatronics 🥇"
+    side_quest = ["선수 지도", "기능경기대회 심사"]
+    building = ["AI agents", "Equipment edge systems", "Large-scale data pipelines"]
 
-- **삼성전자 백엔드 개발자** · 2022–현재
-- **2015 국제기능올림픽 메카트로닉스 금메달** · 선수 지도와 기능경기대회 심사 활동
-- 지금은 **AI 에이전트, 설비 엣지 시스템, 대용량 데이터 파이프라인**을 만듭니다.
+    def motto(self):
+        return "한 계단씩."
+```
 
 [개인 사이트](https://sj-park-kr.github.io/) · [개발 블로그](https://sj-park-kr.github.io/dev-log/) · [LinkedIn](https://www.linkedin.com/in/sj-park-kr) · [이메일](mailto:tjdwp77c@gmail.com)
 
