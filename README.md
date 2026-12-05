@@ -1,5 +1,3 @@
-<a href="https://sj-park-kr.github.io/"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&pause=1200&center=true&vCenter=true&width=600&lines=%ED%95%9C+%EA%B3%84%EB%8B%A8%EC%94%A9.;Backend+Developer+%40+Samsung;AI+agents+%C2%B7+Edge+%C2%B7+Data+pipelines" alt="한 계단씩. Backend Developer @ Samsung. AI agents · Edge · Data pipelines"></a>
-
 ```python
 class SJPark(BackendDeveloper):
     """기능사에서 기능장까지, 선수에서 부심사장까지, 하드웨어 제어에서 백엔드까지.
@@ -28,5 +26,3 @@ class SJPark(BackendDeveloper):
 | [dev-log](https://sj-park-kr.github.io/dev-log/) | 어려운 개발 개념을 하나의 비유로 풀어내는 블로그 |
 | [fullstack-harness](https://github.com/sj-park-kr/fullstack-harness) | AI 해커톤을 위한 Claude Code 하네스 |
 | [SleepingGiant](https://github.com/sj-park-kr/SleepingGiant) | 급등주 찾기 프로그램 |
-
-경력과 기능경기 활동에 대한 자세한 이야기는 [개인 사이트](https://sj-park-kr.github.io/)에 정리했습니다. [English →](https://sj-park-kr.github.io/en/)
